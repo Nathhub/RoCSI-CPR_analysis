@@ -780,6 +780,210 @@ kable(
   kable_styling(full_width = FALSE)
 ```
 
+# Sample-based taxon accumulation curves
+
+```{r rarefaction}
+
+# Agglomerate presence/absence data to genus level
+ps_edna_genus <- tax_glom(ps_edna_pa, taxrank = "Genus")
+ps_cpr_genus  <- tax_glom(ps_cpr_pa,  taxrank = "Genus")
+
+# Extract sample x genus matrices
+edna_genus_mat <- as(otu_table(ps_edna_genus), "matrix")
+cpr_genus_mat  <- as(otu_table(ps_cpr_genus), "matrix")
+
+# Make sure values are presence/absence
+edna_genus_mat <- (edna_genus_mat > 0) * 1
+cpr_genus_mat  <- (cpr_genus_mat > 0) * 1
+
+# Calculate randomized sample accumulation curves
+set.seed(123)
+
+acc_edna <- specaccum(
+  edna_genus_mat,
+  method = "random",
+  permutations = 1000
+)
+
+acc_cpr <- specaccum(
+  cpr_genus_mat,
+  method = "random",
+  permutations = 1000
+)
+
+# Combining
+acc_genus_df <- bind_rows(
+  tibble(
+    Samples = acc_edna$sites,
+    Richness = acc_edna$richness,
+    SD = acc_edna$sd,
+    Method = "eDNA"
+  ),
+  tibble(
+    Samples = acc_cpr$sites,
+    Richness = acc_cpr$richness,
+    SD = acc_cpr$sd,
+    Method = "CPR"
+  )
+)
+
+ggplot(
+  acc_genus_df,
+  aes(
+    x = Samples,
+    y = Richness,
+    colour = Method,
+    fill = Method
+  )
+) +
+  geom_ribbon(
+    aes(
+      ymin = Richness - SD,
+      ymax = Richness + SD
+    ),
+    alpha = 0.2,
+    colour = NA
+  ) +
+  geom_line(linewidth = 1) +
+  geom_vline(
+    xintercept = 36,
+    linetype = "dashed"
+  ) +
+  labs(
+    x = "Number of samples",
+    y = "Accumulated genus richness",
+    colour = NULL,
+    fill = NULL
+  ) +
+  theme_bw()
+```
+```{r values_1}
+acc_genus_df |>
+  filter(Samples == 36)
+```
+
+```{r values_2}
+edna_36 <- acc_edna$richness[acc_edna$sites == 36]
+edna_final <- tail(acc_edna$richness, 1)
+
+tibble(
+  edna_36 = edna_36,
+  edna_final = edna_final,
+  percent_recovered_at_36 = 100 * edna_36 / edna_final,
+  additional_genera_after_36 = edna_final - edna_36
+)
+```
+
+## All shared taxonomic ranks
+
+```{r all_ranks}
+# Function to build accumulation curves at one taxonomic rank
+make_accumulation <- function(ps, tax_rank, method_name) {
+  
+  ps_rank <- tax_glom(ps, taxrank = tax_rank)
+  
+  mat <- as(otu_table(ps_rank), "matrix")
+  
+  if (taxa_are_rows(ps_rank)) {
+    mat <- t(mat)
+  }
+  
+  mat <- (mat > 0) * 1
+  
+  acc <- specaccum(
+    mat,
+    method = "random",
+    permutations = 1000
+  )
+  
+  tibble(
+    Rank = tax_rank,
+    Samples = acc$sites,
+    Richness = acc$richness,
+    SD = acc$sd,
+    Method = method_name
+  )
+}
+
+# Run for all ranks and both datasets
+acc_all_ranks <- map_dfr(
+  ranks_to_test,
+  \(tax_rank) {
+    
+    bind_rows(
+      make_accumulation(
+        ps_edna_pa,
+        tax_rank,
+        "eDNA"
+      ),
+      make_accumulation(
+        ps_cpr_pa,
+        tax_rank,
+        "CPR"
+      )
+    )
+  }
+)
+
+acc_all_ranks <- acc_all_ranks[
+  acc_all_ranks$Rank != "Kingdom",]
+
+acc_all_ranks$Rank <- factor(
+  acc_all_ranks$Rank,
+  levels = c("Phylum", "Class", "Order", "Family", "Genus", "Species")
+)
+
+ggplot(
+  acc_all_ranks,
+  aes(
+    x = Samples,
+    y = Richness,
+    colour = Method,
+    fill = Method
+  )
+) +
+  geom_ribbon(
+    aes(
+      ymin = Richness - SD,
+      ymax = Richness + SD
+    ),
+    alpha = 0.2,
+    colour = NA
+  ) +
+  geom_line(linewidth = 1) +
+  geom_vline(
+    xintercept = 36,
+    linetype = "dashed"
+  ) +
+  facet_wrap(
+    ~ Rank,
+    scales = "free_y"
+  ) +
+  labs(
+    x = "Number of samples",
+    y = "Accumulated taxonomic richness",
+    colour = NULL,
+    fill = NULL
+  ) +
+  theme_bw()
+```
+```{r values_all}
+richness_36 <- acc_all_ranks |>
+  filter(Samples == 36) |>
+  select(
+    Rank,
+    Method,
+    Richness,
+    SD
+  ) |>
+  arrange(
+    factor(Rank, levels = ranks_to_test),
+    Method
+  )
+
+richness_36
+```
+
 # Longitudinal prevalence plots
 
 ## Shared zooplankton genera
@@ -875,6 +1079,317 @@ bin_table <- sample_bins |>
 
 kable(bin_table, format = "html", caption = "Bin membership table")
 
+```
+
+# Quantifying overlap of sampling intervals between RocSI and CPR
+
+```{r overlap}
+library(dplyr)
+library(phyloseq)
+library(sf)
+
+# eDNA sampling starts
+edna_gps <- gps |>
+  transmute(
+    sample = as.character(Name),
+    Lat = as.numeric(Lat),
+    Lon = as.numeric(Lon),
+    Transect = as.factor(Transect)
+  )
+
+# CPR sampling midpoints
+cpr_gps <- data.frame(sample_data(ps_cpr)) |>
+  transmute(
+    sample = as.character(Number),
+    Lat = as.numeric(Latitude),
+    Lon = as.numeric(Longitude),
+    date = Midpoint_Date_Local,
+    cpr = cpr,
+    position = Position
+  )
+
+edna_intervals <- edna_gps |>
+  arrange(Transect, as.numeric(sample)) |>
+  group_by(Transect) |>
+  mutate(
+    end_Lat = lead(Lat),
+    end_Lon = lead(Lon),
+    end_sample = lead(sample)
+  ) |>
+  ungroup()
+
+edna_intervals |>
+  filter(is.na(end_Lon))
+
+library(geosphere)
+
+edna_intervals <- edna_intervals |>
+  mutate(
+    length_km = distHaversine(
+      cbind(Lon, Lat),
+      cbind(end_Lon, end_Lat)
+    ) / 1000
+  )
+
+summary(edna_intervals$length_km)
+
+edna_intervals |>
+  select(sample, Transect, Lon, Lat, end_Lon, end_Lat, length_km)
+
+#### CPR data
+
+cpr_gps <- cpr_gps |>
+  mutate(
+    Transect = as.factor(cpr)
+  )
+
+edna_intervals <- edna_gps |>
+  arrange(Transect, as.numeric(sample)) |>
+  group_by(Transect) |>
+  mutate(
+    end_Lat = lead(Lat),
+    end_Lon = lead(Lon),
+
+    length_km = geosphere::distHaversine(
+      cbind(Lon, Lat),
+      cbind(end_Lon, end_Lat)
+    ) / 1000
+  ) |>
+  ungroup()
+
+edna_intervals |>
+  group_by(Transect) |>
+  summarise(
+    n = sum(!is.na(length_km)),
+    mean_km = mean(length_km, na.rm = TRUE),
+    median_km = median(length_km, na.rm = TRUE),
+    min_km = min(length_km, na.rm = TRUE),
+    max_km = max(length_km, na.rm = TRUE)
+  )
+
+edna_gps |>
+  arrange(Transect, as.numeric(sample)) |>
+  group_by(Transect) |>
+  summarise(
+    start_lon = dplyr::first(Lon),
+    end_lon   = dplyr::last(Lon),
+    min_lon   = min(Lon),
+    max_lon   = max(Lon),
+    direction = if_else(
+      dplyr::last(Lon) > dplyr::first(Lon),
+      "eastward",
+      "westward"
+    )
+  )
+
+edna_track <- edna_gps |>
+  arrange(Transect, as.numeric(sample)) |>
+  group_by(Transect) |>
+  mutate(
+    step_km = c(
+      0,
+      geosphere::distHaversine(
+        cbind(head(Lon, -1), head(Lat, -1)),
+        cbind(tail(Lon, -1), tail(Lat, -1))
+      ) / 1000
+    ),
+    start_km = cumsum(step_km),
+    end_km = lead(start_km),
+    interval_km = end_km - start_km
+  ) |>
+  ungroup()
+
+edna_track |>
+  group_by(Transect) |>
+  summarise(
+    n_intervals = sum(!is.na(interval_km)),
+    median_km = median(interval_km, na.rm = TRUE),
+    mean_km = mean(interval_km, na.rm = TRUE),
+    min_km = min(interval_km, na.rm = TRUE),
+    max_km = max(interval_km, na.rm = TRUE)
+  )
+
+cpr_track <- cpr_gps |>
+  mutate(Transect = as.factor(cpr)) |>
+  group_by(Transect) |>
+  group_modify(~ {
+
+    edna_tr <- edna_track |>
+      filter(Transect == .y$Transect)
+
+    # approx() requires x to be ordered increasingly
+    interp <- edna_tr |>
+      arrange(Lon)
+
+    .x |>
+      mutate(
+        midpoint_km = approx(
+          x = interp$Lon,
+          y = interp$start_km,
+          xout = Lon,
+          rule = 2
+        )$y,
+
+        # CPR sample = ~10 nautical miles = 18.52 km
+        start_km = midpoint_km - 9.26,
+        end_km   = midpoint_km + 9.26
+      )
+  }) |>
+  ungroup()
+
+overlap <- cpr_track |>
+  select(
+    Transect,
+    cpr_sample = sample,
+    cpr_start = start_km,
+    cpr_end = end_km
+  ) |>
+  inner_join(
+    edna_track |>
+      filter(!is.na(end_km)) |>
+      select(
+        Transect,
+        edna_sample = sample,
+        edna_start = start_km,
+        edna_end = end_km
+      ),
+    by = "Transect"
+  ) |>
+  mutate(
+    overlap_km = pmax(
+      0,
+      pmin(cpr_end, edna_end) -
+        pmax(cpr_start, edna_start)
+    ),
+    overlap_cpr_pct = 100 * overlap_km / (cpr_end - cpr_start),
+    overlap_edna_pct = 100 * overlap_km / (edna_end - edna_start)
+  ) |>
+  filter(overlap_km > 0)
+
+cpr_overlap_summary <- overlap |>
+  group_by(Transect, cpr_sample) |>
+  summarise(
+    n_edna = n_distinct(edna_sample),
+    edna_samples = paste(unique(edna_sample), collapse = ", "),
+    total_overlap_km = sum(overlap_km),
+    cpr_overlap_pct = 100 * total_overlap_km / 18.52,
+    .groups = "drop"
+  )
+
+edna_track |>
+  group_by(Transect) |>
+  summarise(
+    any_overlap = any(start_km < lag(end_km), na.rm = TRUE)
+  )
+
+edna_track <- edna_track |>
+  mutate(
+    full_interval_km = end_km - start_km,
+
+    # 50 min sampling during a 60 min cycle
+    sampling_fraction = 50 / 60,
+
+    # End of actual sampling interval
+    sampling_end_km = start_km + full_interval_km * sampling_fraction,
+
+    # Actual distance sampled
+    sampling_length_km = sampling_end_km - start_km
+  )
+
+overlap <- cpr_track |>
+  select(
+    Transect,
+    cpr_sample = sample,
+    cpr_start = start_km,
+    cpr_end = end_km
+  ) |>
+  inner_join(
+    edna_track |>
+      filter(!is.na(sampling_end_km)) |>
+      select(
+        Transect,
+        edna_sample = sample,
+        edna_start = start_km,
+        edna_end = sampling_end_km
+      ),
+    by = "Transect",
+    relationship = "many-to-many"
+  ) |>
+  mutate(
+    overlap_km = pmax(
+      0,
+      pmin(cpr_end, edna_end) -
+        pmax(cpr_start, edna_start)
+    ),
+    overlap_cpr_pct = 100 * overlap_km / (cpr_end - cpr_start),
+    overlap_edna_pct = 100 * overlap_km / (edna_end - edna_start)
+  ) |>
+  filter(overlap_km > 0)
+
+```
+
+# Overalp figure
+
+```{r}
+
+# eDNA intervals
+plot_edna <- edna_track |>
+  filter(!is.na(sampling_end_km)) |>
+  transmute(
+    Transect,
+    sample,
+    Method = "RoCSI-eDNA",
+    start_km,
+    end_km = sampling_end_km
+  )
+
+# CPR intervals
+plot_cpr <- cpr_track |>
+  transmute(
+    Transect,
+    sample,
+    Method = "CPR",
+    start_km,
+    end_km
+  )
+
+# Combine
+plot_intervals <- bind_rows(plot_edna, plot_cpr) |>
+  mutate(
+    Method = factor(Method, levels = c("CPR", "RoCSI-eDNA"))
+  )
+
+ggplot(
+  plot_intervals,
+  aes(
+    x = start_km,
+    xend = end_km,
+    y = Method,
+    yend = Method,
+    colour = Method
+  )
+) +
+  geom_segment(
+    linewidth = 5,
+    alpha = 0.65,
+    lineend = "butt"
+  ) +
+  facet_wrap(
+    ~ Transect,
+    scales = "free_x",
+    ncol = 1
+  ) +
+  labs(
+    x = "Distance along transect (km)",
+    y = NULL,
+    colour = NULL
+  ) +
+  theme_bw() +
+  theme(
+    legend.position = "top",
+    strip.background = element_blank(),
+    panel.grid.minor = element_blank()
+  )
 ```
 
 # Genus prevalence comparison
