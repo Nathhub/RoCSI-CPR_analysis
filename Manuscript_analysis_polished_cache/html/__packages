@@ -29,3 +29,6 @@ ggOceanMaps
 ggspatial
 ggnewscale
 cowplot
+here
+sf
+geosphere

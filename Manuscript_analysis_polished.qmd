@@ -967,6 +967,7 @@ ggplot(
   ) +
   theme_bw()
 ```
+
 ```{r values_all}
 richness_36 <- acc_all_ranks |>
   filter(Samples == 36) |>
