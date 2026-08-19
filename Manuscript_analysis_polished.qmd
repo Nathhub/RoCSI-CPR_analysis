@@ -782,120 +782,60 @@ kable(
 
 # Sample-based taxon accumulation curves
 
-```{r rarefaction}
-
-# Agglomerate presence/absence data to genus level
-ps_edna_genus <- tax_glom(ps_edna_pa, taxrank = "Genus")
-ps_cpr_genus  <- tax_glom(ps_cpr_pa,  taxrank = "Genus")
-
-# Extract sample x genus matrices
-edna_genus_mat <- as(otu_table(ps_edna_genus), "matrix")
-cpr_genus_mat  <- as(otu_table(ps_cpr_genus), "matrix")
-
-# Make sure values are presence/absence
-edna_genus_mat <- (edna_genus_mat > 0) * 1
-cpr_genus_mat  <- (cpr_genus_mat > 0) * 1
-
-# Calculate randomized sample accumulation curves
-set.seed(123)
-
-acc_edna <- specaccum(
-  edna_genus_mat,
-  method = "random",
-  permutations = 1000
-)
-
-acc_cpr <- specaccum(
-  cpr_genus_mat,
-  method = "random",
-  permutations = 1000
-)
-
-# Combining
-acc_genus_df <- bind_rows(
-  tibble(
-    Samples = acc_edna$sites,
-    Richness = acc_edna$richness,
-    SD = acc_edna$sd,
-    Method = "eDNA"
-  ),
-  tibble(
-    Samples = acc_cpr$sites,
-    Richness = acc_cpr$richness,
-    SD = acc_cpr$sd,
-    Method = "CPR"
-  )
-)
-
-ggplot(
-  acc_genus_df,
-  aes(
-    x = Samples,
-    y = Richness,
-    colour = Method,
-    fill = Method
-  )
-) +
-  geom_ribbon(
-    aes(
-      ymin = Richness - SD,
-      ymax = Richness + SD
-    ),
-    alpha = 0.2,
-    colour = NA
-  ) +
-  geom_line(linewidth = 1) +
-  geom_vline(
-    xintercept = 36,
-    linetype = "dashed"
-  ) +
-  labs(
-    x = "Number of samples",
-    y = "Accumulated genus richness",
-    colour = NULL,
-    fill = NULL
-  ) +
-  theme_bw()
-```
-```{r values_1}
-acc_genus_df |>
-  filter(Samples == 36)
-```
-
-```{r values_2}
-edna_36 <- acc_edna$richness[acc_edna$sites == 36]
-edna_final <- tail(acc_edna$richness, 1)
-
-tibble(
-  edna_36 = edna_36,
-  edna_final = edna_final,
-  percent_recovered_at_36 = 100 * edna_36 / edna_final,
-  additional_genera_after_36 = edna_final - edna_36
-)
-```
-
-## All shared taxonomic ranks
-
 ```{r all_ranks}
-# Function to build accumulation curves at one taxonomic rank
-make_accumulation <- function(ps, tax_rank, method_name) {
-  
-  ps_rank <- tax_glom(ps, taxrank = tax_rank)
-  
-  mat <- as(otu_table(ps_rank), "matrix")
-  
-  if (taxa_are_rows(ps_rank)) {
+
+# Function to build sample x taxon presence/absence matrix
+make_rank_matrix <- function(ps, tax_rank) {
+
+  mat <- as(otu_table(ps), "matrix")
+
+  if (taxa_are_rows(ps)) {
     mat <- t(mat)
   }
-  
-  mat <- (mat > 0) * 1
-  
+
+  tax_labels <- as.vector(tax_table(ps)[, tax_rank])
+
+  keep <- !is.na(tax_labels) &
+    tax_labels != "" &
+    tax_labels != "N/A" &
+    tax_labels != "Unclassified"
+
+  mat <- mat[, keep, drop = FALSE]
+  tax_labels <- tax_labels[keep]
+
+  # Collapse OTUs belonging to the same taxon
+  mat_rank <- rowsum(
+    t(mat),
+    group = tax_labels
+  )
+
+  mat_rank <- t(mat_rank)
+
+  # Presence / absence
+  mat_rank <- (mat_rank > 0) * 1
+
+  # Remove taxa absent from all samples
+  mat_rank <- mat_rank[
+    ,
+    colSums(mat_rank) > 0,
+    drop = FALSE
+  ]
+
+  mat_rank
+}
+
+
+# Function to calculate accumulation curve at one taxonomic rank
+make_accumulation <- function(ps, tax_rank, method_name) {
+
+  mat <- make_rank_matrix(ps, tax_rank)
+
   acc <- specaccum(
     mat,
     method = "random",
     permutations = 1000
   )
-  
+
   tibble(
     Rank = tax_rank,
     Samples = acc$sites,
@@ -905,11 +845,14 @@ make_accumulation <- function(ps, tax_rank, method_name) {
   )
 }
 
-# Run for all ranks and both datasets
+
+# Run accumulation analysis for all shared taxonomic ranks
+set.seed(123)
+
 acc_all_ranks <- map_dfr(
   ranks_to_test,
   \(tax_rank) {
-    
+
     bind_rows(
       make_accumulation(
         ps_edna_pa,
@@ -925,14 +868,27 @@ acc_all_ranks <- map_dfr(
   }
 )
 
-acc_all_ranks <- acc_all_ranks[
-  acc_all_ranks$Rank != "Kingdom",]
 
+# Remove Kingdom
+acc_all_ranks <- acc_all_ranks[
+  acc_all_ranks$Rank != "Kingdom",
+]
+
+
+# Set taxonomic rank order
 acc_all_ranks$Rank <- factor(
   acc_all_ranks$Rank,
-  levels = c("Phylum", "Class", "Order", "Family", "Genus", "Species")
+  levels = c(
+    "Phylum",
+    "Class",
+    "Order",
+    "Family",
+    "Genus",
+    "Species"
+  )
 )
 
+# Plot accumulation curves
 ggplot(
   acc_all_ranks,
   aes(
@@ -950,14 +906,17 @@ ggplot(
     alpha = 0.2,
     colour = NA
   ) +
-  geom_line(linewidth = 1) +
+  geom_line(
+    linewidth = 1
+  ) +
   geom_vline(
     xintercept = 36,
     linetype = "dashed"
   ) +
   facet_wrap(
     ~ Rank,
-    scales = "free_y"
+    scales = "free_y",
+    ncol = 3
   ) +
   labs(
     x = "Number of samples",
@@ -965,10 +924,16 @@ ggplot(
     colour = NULL,
     fill = NULL
   ) +
-  theme_bw()
+  theme_bw() +
+  theme(
+    legend.position = "top",
+    strip.background = element_blank(),
+    panel.grid.minor = element_blank()
+  )
 ```
 
 ```{r values_all}
+# Check richness at equivalent sampling effort (36 samples)
 richness_36 <- acc_all_ranks |>
   filter(Samples == 36) |>
   select(
@@ -977,10 +942,7 @@ richness_36 <- acc_all_ranks |>
     Richness,
     SD
   ) |>
-  arrange(
-    factor(Rank, levels = ranks_to_test),
-    Method
-  )
+  arrange(Rank, Method)
 
 richness_36
 ```
