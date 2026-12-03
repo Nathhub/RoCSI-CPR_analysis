@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - Manuscript_analysis_polished.qmd
 
 website:
   title: "RoCSI-CPR analysis report"

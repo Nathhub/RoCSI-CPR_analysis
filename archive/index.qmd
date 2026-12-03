@@ -1,0 +1,35 @@
+---
+title: "AtlantECO RoCSI-CPR eDNA Metabarcoding — Combined 18S & COI Report"
+author: "Nathan Hubot, Susan Evans, Julie Robidart"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    theme: cosmo
+    code-fold: true
+    code-block-bg: true
+editor: source
+execute:
+  echo: true
+  warning: false
+  message: false
+  cache: true
+---
+
+```{r, child="context.qmd"}
+```
+
+```{r, child="RoCSI-CPR_combined_metabarcoding.qmd"}
+```
+
+```{r, child="18S_RoCSI-CPR_analysis.qmd"}
+```
+
+```{r, child="COI_RoCSI-CPR_analysis.qmd"}
+```
+
+```{r, child="CPR_analysis.qmd"}
+```
+
+```{r, child="Discussion.qmd"}
+```

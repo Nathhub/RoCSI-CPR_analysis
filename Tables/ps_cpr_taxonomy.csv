@@ -1,0 +1,184 @@
+"","Kingdom","Phylum","Class","Order","Family","Genus","Species","Organism","Species_clean","Species_full","Species_full_clean","Total_reads","Prevalence"
+"Calanus helgolandicus","Animalia","Arthropoda","Hexanauplia","Calanoida","Calanidae","Calanus","Calanus_helgolandicus","Calanus helgolandicus","helgolandicus","Calanus_helgolandicus","Calanus_helgolandicus",95,11
+"Neocalanus gracilis","Animalia","Arthropoda","Hexanauplia","Calanoida","Calanidae","Neocalanus","Neocalanus_gracilis","Neocalanus gracilis","gracilis","Neocalanus_gracilis","Neocalanus_gracilis",15,5
+"Nannocalanus minor","Animalia","Arthropoda","Hexanauplia","Calanoida","Calanidae","Nannocalanus","Nannocalanus_minor","Nannocalanus minor","minor","Nannocalanus_minor","Nannocalanus_minor",94,12
+"Euchaeta acuta","Animalia","Arthropoda","Hexanauplia","Calanoida","Euchaetidae","Euchaeta","Euchaeta_acuta","Euchaeta acuta","acuta","Euchaeta_acuta","Euchaeta_acuta",1,1
+"Metridia lucens","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridiidae","Metridia","Metridia_lucens","Metridia lucens","lucens","Metridia_lucens","Metridia_lucens",4,2
+"Pleuromamma abdominalis","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridiidae","Pleuromamma","Pleuromamma_abdominalis","Pleuromamma abdominalis","abdominalis","Pleuromamma_abdominalis","Pleuromamma_abdominalis",6,3
+"Pleuromamma borealis","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridiidae","Pleuromamma","Pleuromamma_borealis","Pleuromamma borealis","borealis","Pleuromamma_borealis","Pleuromamma_borealis",12,3
+"Pleuromamma gracilis","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridiidae","Pleuromamma","Pleuromamma_gracilis","Pleuromamma gracilis","gracilis","Pleuromamma_gracilis","Pleuromamma_gracilis",55,7
+"Gammaridea","Animalia","Arthropoda","Malacostraca","Amphipoda","N/A","N/A",NA,"Gammaridea","N/A","N/A",NA,65,5
+"Hyperiidea (Total)","Animalia","Arthropoda","Malacostraca","Amphipoda","N/A","N/A",NA,"Hyperiidea (Total)","N/A","N/A",NA,50,10
+"Decapoda larvae (Total)","Animalia","Arthropoda","Malacostraca","Decapoda","N/A","N/A",NA,"Decapoda larvae (Total)","N/A","N/A",NA,775,14
+"Euphausiacea Total","Animalia","Arthropoda","Malacostraca","Euphausiacea","N/A","N/A",NA,"Euphausiacea Total","N/A","N/A",NA,100.0002,16
+"Chaetognatha eyecount","Animalia","Chaetognatha","Sagittoidea","N/A","N/A","N/A",NA,"Chaetognatha eyecount","N/A","N/A",NA,377.0001,20
+"Fish eggs (Total)","Animalia","Chordata","N/A","N/A","N/A","N/A",NA,"Fish eggs (Total)","N/A","N/A",NA,15,6
+"Fish larvae","Animalia","Chordata","N/A","N/A","N/A","N/A",NA,"Fish larvae","N/A","N/A",NA,7,5
+"Centropages bradyi","Animalia","Arthropoda","Hexanauplia","Calanoida","Centropagidae","Centropages","Centropages_bradyi","Centropages bradyi","bradyi","Centropages_bradyi","Centropages_bradyi",4,2
+"Centropages violaceus","Animalia","Arthropoda","Hexanauplia","Calanoida","Centropagidae","Centropages","Centropages_violaceus","Centropages violaceus","violaceus","Centropages_violaceus","Centropages_violaceus",1,1
+"Heterorhabdus papilliger","Animalia","Arthropoda","Hexanauplia","Calanoida","Heterorhabdidae","Heterorhabdus","Heterorhabdus_papilliger","Heterorhabdus papilliger","papilliger","Heterorhabdus_papilliger","Heterorhabdus_papilliger",5,2
+"Pleuromamma piseki","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridiidae","Pleuromamma","Pleuromamma_piseki","Pleuromamma piseki","piseki","Pleuromamma_piseki","Pleuromamma_piseki",5,2
+"Candacia spp. (Unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Candaciidae","Candacia",NA,"Candacia spp. (Unidentified)","N/A","N/A",NA,5,3
+"Pleuromamma spp. (Unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridiidae","Pleuromamma",NA,"Pleuromamma spp. (Unidentified)","N/A","N/A",NA,38,6
+"Siphonophora","Animalia","Cnidaria","Hydrozoa","Siphonophorae","N/A","N/A",NA,"Siphonophora","N/A","N/A",NA,4e-04,4
+"Cumacea","Animalia","Arthropoda","Malacostraca","Cumacea","N/A","N/A",NA,"Cumacea","N/A","N/A",NA,2,1
+"Sergestidae","Animalia","Arthropoda","Malacostraca","Decapoda","Sergestidae","N/A",NA,"Sergestidae","N/A","N/A",NA,1,1
+"Isopoda (Total)","Animalia","Arthropoda","Malacostraca","Isopoda","N/A","N/A",NA,"Isopoda (Total)","N/A","N/A",NA,1,1
+"Lepas nauplii","Animalia","Arthropoda","Thecostraca","Pedunculata","Lepadidae","Lepas",NA,"Lepas nauplii","","N/A",NA,31,7
+"Mysidacea","Animalia","Arthropoda","Malacostraca","Mysida","N/A","N/A",NA,"Mysidacea","N/A","N/A",NA,2,1
+"Ostracoda","Animalia","Arthropoda","Ostracoda","N/A","N/A","N/A",NA,"Ostracoda","N/A","N/A",NA,101,12
+"Echinoderm post larvae","Animalia","Echinodermata","N/A","N/A","N/A","N/A",NA,"Echinoderm post larvae","N/A","N/A",NA,24,3
+"Thaliacea","Animalia","Chordata","Thaliacea","N/A","N/A","N/A",NA,"Thaliacea","N/A","N/A",NA,9e-04,9
+"Stomatopoda","Animalia","Arthropoda","Malacostraca","Stomatopoda","N/A","N/A",NA,"Stomatopoda","N/A","N/A",NA,6,1
+"Amphipoda (Unidentified)","Animalia","Arthropoda","Malacostraca","Amphipoda","N/A","N/A",NA,"Amphipoda (Unidentified)","N/A","N/A",NA,17,1
+"Doliolidae","Animalia","Chordata","Thaliacea","Doliolida","Doliolidae","N/A",NA,"Doliolidae","N/A","N/A",NA,110,9
+"Alteutha spp.","Animalia","Arthropoda","Hexanauplia","Poecilostomatoida","Alteuthidae","Alteutha",NA,"Alteutha spp.","spp.","Alteutha_spp.",NA,5,2
+"Lucifer spp.","Animalia","Arthropoda","Malacostraca","Eucarida","Luciferidae","Lucifer",NA,"Lucifer spp.","spp.","Lucifer_spp.",NA,0,0
+"Pontellidae (Unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Pontellidae","Pontellidae",NA,"Pontellidae (Unidentified)","spp.","Pontellidae_spp.",NA,4,2
+"Scina spp.","Animalia","Arthropoda","Malacostraca","Amphipoda","Scinidae","Scina",NA,"Scina spp.","spp.","Scina_spp.",NA,1,1
+"Mollusc eggs (+)","Animalia","Mollusca","N/A","N/A","N/A","N/A",NA,"Mollusc eggs (+)","N/A","N/A",NA,1e-04,1
+"Cnidaria tissue","Animalia","Cnidaria","N/A","N/A","N/A","N/A",NA,"Cnidaria tissue","N/A","N/A",NA,0.0026,26
+"Aetideus spp. (Unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Aetideidae","Aetideus",NA,"Aetideus spp. (Unidentified)","N/A","N/A",NA,1e-04,1
+"Paraeuchaeta hebes","Animalia","Arthropoda","Hexanauplia","Calanoida","Euchaetidae","Paraeuchaeta","Paraeuchaeta_hebes","Paraeuchaeta hebes","hebes","Paraeuchaeta_hebes","Paraeuchaeta_hebes",1,1
+"Euchaetidae (unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Euchaetidae","Euchaetidae",NA,"Euchaetidae (unidentified)","N/A","N/A",NA,2,2
+"Plastic Total (trial)","N/A","N/A","N/A","N/A","N/A","N/A",NA,"Plastic Total (trial)","N/A","N/A",NA,51,17
+"Anchovy egg","Animalia","Chordata","Actinopterygii","Clupeiformes","Engraulidae","N/A",NA,"Anchovy egg","N/A","N/A",NA,2,1
+"Calanus I-IV","Animalia","Arthropoda","Hexanauplia","Calanoida","Calanidae","Calanus",NA,"Calanus I-IV","N/A","N/A",NA,450.0002,8
+"Para-Pseudocalanus spp.","Animalia","Arthropoda","Hexanauplia","Calanoida","Clausocalanidae","Para-Pseudocalanus",NA,"Para-Pseudocalanus spp.","N/A","N/A",NA,3600.0002,28
+"Temora longicornis","Animalia","Arthropoda","Hexanauplia","Calanoida","Temoridae","Temora","Temora_longicornis","Temora longicornis","longicornis","Temora_longicornis","Temora_longicornis",1350.0003,8
+"Acartia spp. (unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Acartiidae","Acartia",NA,"Acartia spp. (unidentified)","N/A","N/A",NA,8350.0004,15
+"Centropages typicus","Animalia","Arthropoda","Hexanauplia","Calanoida","Centropagidae","Centropages","Centropages_typicus","Centropages typicus","typicus","Centropages_typicus","Centropages_typicus",6250.0004,25
+"Centropages hamatus","Animalia","Arthropoda","Hexanauplia","Calanoida","Centropagidae","Centropages","Centropages_hamatus","Centropages hamatus","hamatus","Centropages_hamatus","Centropages_hamatus",1750,3
+"Isias clavipes","Animalia","Arthropoda","Hexanauplia","Calanoida","Isidae","Isias","Isias_clavipes","Isias clavipes","clavipes","Isias_clavipes","Isias_clavipes",350,2
+"Clausocalanus spp.","Animalia","Arthropoda","Hexanauplia","Calanoida","Clausocalanidae","Clausocalanus",NA,"Clausocalanus spp.","N/A","N/A",NA,2550.0005,21
+"Oithona spp.","Animalia","Arthropoda","Hexanauplia","Cyclopoida","Oithonidae","Oithona",NA,"Oithona spp.","N/A","N/A",NA,1300.0004,20
+"Corycaeus spp.","Animalia","Arthropoda","Hexanauplia","Poecilostomatoida","Corycaeidae","Ditrichocorycaeus",NA,"Corycaeus spp.","N/A","N/A",NA,300.0002,8
+"Podon spp.","Animalia","Arthropoda","Branchiopoda","Cladocera","Podonidae","Podon",NA,"Podon spp.","N/A","N/A",NA,150.0001,3
+"Evadne spp.","Animalia","Arthropoda","Branchiopoda","Cladocera","Podonidae","Evadne",NA,"Evadne spp.","N/A","N/A",NA,850.0011,19
+"Cyphonautes","Animalia","Bryozoa","Gymnolaemata","Cheilostomatida","N/A","N/A",NA,"Cyphonautes","N/A","N/A",NA,3e-04,3
+"Echinoderm larvae","Animalia","Echinodermata","N/A","N/A","N/A","N/A",NA,"Echinoderm larvae","N/A","N/A",NA,1800,14
+"Dictyocysta spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Dictyocystidae","Dictyocysta",NA,"Dictyocysta spp.","N/A","N/A",NA,11750,18
+"Parafavella gigantea","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Parafavella","Parafavella_gigantea","Parafavella gigantea","gigantea","Parafavella_gigantea","Parafavella_gigantea",50,1
+"Ischnocalanus","Animalia","Arthropoda","Hexanauplia","Calanoida","Calanidae","Ischnocalanus",NA,"Ischnocalanus","N/A","N/A",NA,1e-04,1
+"Candacia I-IV","Animalia","Arthropoda","Hexanauplia","Calanoida","Candaciidae","Candacia",NA,"Candacia I-IV","N/A","N/A",NA,3e-04,3
+"Harpacticoida Total Traverse","Animalia","Arthropoda","Hexanauplia","Harpacticoida","N/A","N/A",NA,"Harpacticoida Total Traverse","N/A","N/A",NA,50.0002,3
+"Euterpina acutifrons","Animalia","Arthropoda","Hexanauplia","Harpacticoida","Euterpinidae","Euterpina","Euterpina_acutifrons","Euterpina acutifrons","acutifrons","Euterpina_acutifrons","Euterpina_acutifrons",50.0001,2
+"Lucicutia spp.","Animalia","Arthropoda","Hexanauplia","Calanoida","Lucicutiidae","Lucicutia",NA,"Lucicutia spp.","N/A","N/A",NA,3e-04,3
+"Mecynocera clausi","Animalia","Arthropoda","Hexanauplia","Calanoida","Temoridae","Mecynocera","Mecynocera_clausi","Mecynocera clausi","clausi","Mecynocera_clausi","Mecynocera_clausi",50,1
+"Oncaea spp.","Animalia","Arthropoda","Hexanauplia","Poecilostomatoida","Oncaeidae","Oncaea",NA,"Oncaea spp.","N/A","N/A",NA,5e-04,5
+"Parapontella brevicornis","Animalia","Arthropoda","Hexanauplia","Calanoida","Pontellidae","Parapontella","Parapontella_brevicornis","Parapontella brevicornis","brevicornis","Parapontella_brevicornis","Parapontella_brevicornis",150.0001,2
+"Copepod nauplii","Animalia","Arthropoda","Hexanauplia","Copepoda","N/A","N/A",NA,"Copepod nauplii","N/A","N/A",NA,4100.0001,24
+"Acartia negligens","Animalia","Arthropoda","Hexanauplia","Calanoida","Acartiidae","Acartia","Acartia_negligens","Acartia negligens","negligens","Acartia_negligens","Acartia_negligens",100,2
+"Copepod eggs","Animalia","Arthropoda","Hexanauplia","Copepoda","N/A","N/A",NA,"Copepod eggs","N/A","N/A",NA,10900.0002,31
+"Cirripede larvae (Total)","Animalia","Arthropoda","Thecostraca","N/A","N/A","N/A",NA,"Cirripede larvae (Total)","N/A","N/A",NA,50.0004,5
+"Euphausiacea calyptopis","Animalia","Arthropoda","Malacostraca","Euphausiacea","N/A","N/A",NA,"Euphausiacea calyptopis","N/A","N/A",NA,200.0005,9
+"Foraminifera (Total)","Protista","Foraminifera","N/A","N/A","N/A","N/A",NA,"Foraminifera (Total)","N/A","N/A",NA,9500.0001,27
+"Radiolaria Total","Protista","Radiolaria","N/A","N/A","N/A","N/A",NA,"Radiolaria Total","N/A","N/A",NA,10000,12
+"Zoothamnium pelagicum","Protista","Ciliophora","Oligohymenophorea","Sessilida","Zoothamniidae","Zoothamnium","Zoothamnium_pelagicum","Zoothamnium pelagicum","pelagicum","Zoothamnium_pelagicum","Zoothamnium_pelagicum",100,1
+"Centropages spp. (Unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Centropagidae","Centropages",NA,"Centropages spp. (Unidentified)","N/A","N/A",NA,100,2
+"Tintinnopsis spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnopsidae","Tintinnopsis",NA,"Tintinnopsis spp.","N/A","N/A",NA,350,2
+"Rotifer eggs","Animalia","Rotifera","N/A","N/A","N/A","N/A",NA,"Rotifer eggs","N/A","N/A",NA,50,1
+"Spindelei","Protista","Radiolaria","N/A","N/A","N/A","N/A",NA,"Spindelei","N/A","N/A",NA,50,1
+"Echinospira larvae","Animalia","Echinodermata","N/A","N/A","N/A","N/A",NA,"Echinospira larvae","N/A","N/A",NA,50,1
+"Acantharia spp","Protista","Radiolaria","Acantharea","N/A","N/A","N/A",NA,"Acantharia spp","N/A","N/A",NA,8800,7
+"Radiolaria non-Acantharian","Protista","Radiolaria","N/A","N/A","N/A","N/A",NA,"Radiolaria non-Acantharian","N/A","N/A",NA,1500.0001,10
+"Paracalanus spp.","Animalia","Arthropoda","Hexanauplia","Calanoida","Paracalanidae","Paracalanus",NA,"Paracalanus spp.","N/A","N/A",NA,1000.0004,19
+"Ctenocalanus spp. (Unidentified)","Animalia","Arthropoda","Hexanauplia","Calanoida","Ctenocalanidae","Ctenocalanus",NA,"Ctenocalanus spp. (Unidentified)","N/A","N/A",NA,100,2
+"Codonellopsis spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Multiple Families","Codonellopsis",NA,"Codonellopsis spp.","N/A","N/A",NA,50,1
+"Appendicularia","Animalia","Chordata","Appendicularia","N/A","N/A","N/A",NA,"Appendicularia","N/A","N/A",NA,1000.0002,14
+"Cirripede nauplii","Animalia","Arthropoda","Thecostraca","N/A","N/A","N/A",NA,"Cirripede nauplii","N/A","N/A",NA,50.0004,5
+"Dadayiella spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Dadayiella",NA,"Dadayiella spp.","N/A","N/A",NA,100.0001,2
+"Eutintinnus spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Eutintinnus",NA,"Eutintinnus spp.","N/A","N/A",NA,550,8
+"Parafavella spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Parafavella",NA,"Parafavella spp.","N/A","N/A",NA,300,1
+"Rhabdonella spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Rhabdonella",NA,"Rhabdonella spp.","N/A","N/A",NA,3350,15
+"Salpingella spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Salpingella",NA,"Salpingella spp.","N/A","N/A",NA,7100,15
+"Stenosemella spp.","Protista","Ciliophora","Spirotrichea","Tintinnida","Tintinnidae","Stenosemella",NA,"Stenosemella spp.","N/A","N/A",NA,200,3
+"Reophax scotti","Protista","Foraminifera","Textulariina","Lituolida","Reophacidae","Reophax","Reophax_scotti","Reophax scotti","scotti","Reophax_scotti","Reophax_scotti",100,2
+"Colonial Radiolaria spp.","Protista","Radiolaria","N/A","N/A","N/A","N/A",NA,"Colonial Radiolaria spp.","N/A","N/A",NA,1e-04,1
+"Pleuromamma V-VI (Trav)","Animalia","Arthropoda","Hexanauplia","Calanoida","Metridinidae","Pleuromamma",NA,"Pleuromamma V-VI (Trav)","N/A","N/A",NA,250,4
+"Oikopleura spp.","Animalia","Chordata","Appendicularia","Copelata","Oikopleuridae","Oikopleura",NA,"Oikopleura spp.","N/A","N/A",NA,50,1
+"Bivalvia larvae","Animalia","Mollusca","Bivalvia","N/A","N/A","N/A",NA,"Bivalvia larvae","N/A","N/A",NA,50.0003,4
+"Tintinnida Total","Protista","Ciliophora","Spirotrichea","Tintinnida","N/A","N/A",NA,"Tintinnida Total","N/A","N/A",NA,22650,29
+"Thecosomata (North Atlantic)","Animalia","Mollusca","Gastropoda","Thecosomata","N/A","N/A",NA,"Thecosomata (North Atlantic)","N/A","N/A",NA,250.0005,9
+"Gastropoda (unidentified)","Animalia","Mollusca","Gastropoda","N/A","N/A","N/A",NA,"Gastropoda (unidentified)","N/A","N/A",NA,100.0003,4
+"Fungi (+ only)","Fungi","N/A","N/A","N/A","N/A","N/A",NA,"Fungi (+ only)","N/A","N/A",NA,2e-04,2
+"Pseudocalanus spp. adult Total","Animalia","Arthropoda","Hexanauplia","Calanoida","Clausocalanidae","Pseudocalanus",NA,"Pseudocalanus spp. adult Total","N/A","N/A",NA,200,2
+"Cyclopoida unidentified","Animalia","Arthropoda","Hexanauplia","Cyclopoida","N/A","N/A",NA,"Cyclopoida unidentified","N/A","N/A",NA,50.0001,2
+"Paralia sulcata","Protista","Ochrophyta","Bacillariophyceae","Biddulphiales","Paraliaceae","Paralia","Paralia_sulcata","Paralia sulcata","sulcata","Paralia_sulcata","Paralia_sulcata",15000.0001,2
+"Skeletonema costatum","Protista","Ochrophyta","Bacillariophyceae","Thalassiosirales","Skeletonemataceae","Skeletonema","Skeletonema_costatum","Skeletonema costatum","costatum","Skeletonema_costatum","Skeletonema_costatum",15000,1
+"Thalassiosira spp.","Protista","Ochrophyta","Bacillariophyceae","Thalassiosirales","Thalassiosiraceae","Thalassiosira",NA,"Thalassiosira spp.","N/A","N/A",NA,110000,6
+"Rhizosolenia styliformis","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Rhizosolenia","Rhizosolenia_styliformis","Rhizosolenia styliformis","styliformis","Rhizosolenia_styliformis","Rhizosolenia_styliformis",305000.0003,13
+"Rhizosolenia hebetata semispina","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Rhizosolenia",NA,"Rhizosolenia hebetata semispina","hebetata semispina","Rhizosolenia_hebetata semispina",NA,30000,2
+"Chaetoceros (Hyalochaete) spp.","Protista","Ochrophyta","Bacillariophyceae","Chaetocerotales","Chaetoceraceae","Chaetoceros",NA,"Chaetoceros (Hyalochaete) spp.","spp.","Chaetoceros_spp.",NA,520000,14
+"Chaetoceros (Phaeoceros) spp.","Protista","Ochrophyta","Bacillariophyceae","Chaetocerotales","Chaetoceraceae","Chaetoceros",NA,"Chaetoceros (Phaeoceros) spp.","spp.","Chaetoceros_spp.",NA,155000,9
+"Odontella sinensis","Protista","Ochrophyta","Bacillariophyceae","Biddulphiales","Biddulphiaceae","Odontella","Odontella_sinensis","Odontella sinensis","sinensis","Odontella_sinensis","Odontella_sinensis",2e-04,2
+"Thalassionema nitzschioides","Protista","Ochrophyta","Bacillariophyceae","Thalassionematales","Thalassionemataceae","Thalassionema","Thalassionema_nitzschioides","Thalassionema nitzschioides","nitzschioides","Thalassionema_nitzschioides","Thalassionema_nitzschioides",30000,2
+"Ceratium fusus","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_fusus","Ceratium fusus","fusus","Tripos_fusus","Tripos_fusus",770000.0004,29
+"Ceratium furca","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_furca","Ceratium furca","furca","Tripos_furca","Tripos_furca",950000.0002,27
+"Ceratium lineatum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_lineatum","Ceratium lineatum","lineatum","Tripos_lineatum","Tripos_lineatum",15000.0001,2
+"Ceratium tripos","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_tripos","Ceratium tripos","tripos","Tripos_tripos","Tripos_tripos",220000.0012,24
+"Ceratium macroceros","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_macroceros","Ceratium macroceros","macroceros","Tripos_macroceros","Tripos_macroceros",280000.0009,21
+"Ceratium horridum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_horridum","Ceratium horridum","horridum","Tripos_horridum","Tripos_horridum",60000.0002,6
+"Ceratium longipes","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_longipes","Ceratium longipes","longipes","Tripos_longipes","Tripos_longipes",1e-04,1
+"Ceratium arcticum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_arcticum","Ceratium arcticum","arcticum","Tripos_arcticum","Tripos_arcticum",165000.0006,17
+"Bacteriastrum spp.","Protista","Ochrophyta","Bacillariophyceae","Bacteriastrales","Bacteriastraceae","Bacteriastrum",NA,"Bacteriastrum spp.","N/A","N/A",NA,15000,1
+"Hemiaulus spp.","Protista","Ochrophyta","Bacillariophyceae","Hemiaulales","Hemiaulaceae","Hemiaulus",NA,"Hemiaulus spp.","N/A","N/A",NA,15000,1
+"Leptocylindrus danicus","Protista","Ochrophyta","Bacillariophyceae","Leptocylindrales","Leptocylindraceae","Leptocylindrus","Leptocylindrus_danicus","Leptocylindrus danicus","danicus","Leptocylindrus_danicus","Leptocylindrus_danicus",65000,3
+"Cylindrotheca closterium","Protista","Ochrophyta","Bacillariophyceae","Naviculales","Bacillariaceae","Cylindrotheca","Cylindrotheca_closterium","Cylindrotheca closterium","closterium","Cylindrotheca_closterium","Cylindrotheca_closterium",60000,4
+"Rhaphoneis amphiceros","Protista","Ochrophyta","Bacillariophyceae","Naviculales","Rhaphoneidaceae","Rhaphoneis","Rhaphoneis_amphiceros","Rhaphoneis amphiceros","amphiceros","Rhaphoneis_amphiceros","Rhaphoneis_amphiceros",15000,1
+"Coccolithaceae (Total)","Protista","Haptophyta","Prymnesiophyceae","Isochrysidales","Coccolithaceae","N/A",NA,"Coccolithaceae (Total)","N/A","N/A",NA,1725000,25
+"Pterosperma spp. (Total)","Protista","Dinoflagellata","Dinophyceae","Dinophysales","Dinophysiaceae","Pterosperma",NA,"Pterosperma spp. (Total)","N/A","N/A",NA,15000,1
+"Silicoflagellates","Protista","Ochrophyta","Dictyochophyceae","Dictyochales","Dictyochaceae","N/A",NA,"Silicoflagellates","N/A","N/A",NA,1270000.0002,12
+"Odontella mobiliensis","Protista","Ochrophyta","Bacillariophyceae","Biddulphiales","Biddulphiaceae","Odontella","Odontella_mobiliensis","Odontella mobiliensis","mobiliensis","Odontella_mobiliensis","Odontella_mobiliensis",1e-04,1
+"Ceratium arietinum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_arietinum","Ceratium arietinum","arietinum","Tripos_arietinum","Tripos_arietinum",2e-04,2
+"Ceratium azoricum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_azoricum","Ceratium azoricum","azoricum","Tripos_azoricum","Tripos_azoricum",1e-04,1
+"Ceratium candelabrum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_candelabrum","Ceratium candelabrum","candelabrum","Tripos_candelabrum","Tripos_candelabrum",45000.0005,8
+"Ceratium extensum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_extensum","Ceratium extensum","extensum","Tripos_extensum","Tripos_extensum",30000,2
+"Ceratium gibberum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_gibberum","Ceratium gibberum","gibberum","Tripos_gibberum","Tripos_gibberum",15000,1
+"Ceratium hexacanthum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_hexacanthum","Ceratium hexacanthum","hexacanthum","Tripos_hexacanthum","Tripos_hexacanthum",45000.0009,12
+"Ceratium minutum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_minutum","Ceratium minutum","minutum","Tripos_minutum","Tripos_minutum",35000,1
+"Ceratium pulchellum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_pulchellum","Ceratium pulchellum","pulchellum","Tripos_pulchellum","Tripos_pulchellum",15000,1
+"Ceratium trichoceros","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos","Tripos_trichoceros","Ceratium trichoceros","trichoceros","Tripos_trichoceros","Tripos_trichoceros",30000.0002,4
+"Cladopyxis spp.","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Cladopyxis",NA,"Cladopyxis spp.","N/A","N/A",NA,1e-04,1
+"Dinophysis spp. Total","Protista","Dinoflagellata","Dinophyceae","Dinophysales","Dinophysiaceae","Dinophysis",NA,"Dinophysis spp. Total","N/A","N/A",NA,75000.0002,7
+"Gonyaulax spp.","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Gonyaulacaceae","Gonyaulax",NA,"Gonyaulax spp.","N/A","N/A",NA,45000.0003,6
+"Oxytoxum spp.","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Goniodomataceae","Oxytoxum",NA,"Oxytoxum spp.","N/A","N/A",NA,110000.0003,9
+"Protoperidinium spp.","Protista","Dinoflagellata","Dinophyceae","Peridiniales","Protoperidiniaceae","Protoperidinium",NA,"Protoperidinium spp.","N/A","N/A",NA,105000.001,17
+"Podolampas spp.","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Goniodomataceae","Podolampas",NA,"Podolampas spp.","N/A","N/A",NA,15000.0001,2
+"Pronoctiluca pelagica","Protista","Dinoflagellata","Dinophyceae","Noctilucales","Noctilucaceae","Pronoctiluca","Pronoctiluca_pelagica","Pronoctiluca pelagica","pelagica","Pronoctiluca_pelagica","Pronoctiluca_pelagica",50000.0001,3
+"Prorocentrum spp. Total","Protista","Dinoflagellata","Dinophyceae","Prorocentrales","Prorocentraceae","Prorocentrum",NA,"Prorocentrum spp. Total","N/A","N/A",NA,100000.0001,5
+"Noctiluca scintillans","Protista","Dinoflagellata","Noctiluciphyceae","Noctilucales","Noctilucaceae","Noctiluca","Noctiluca_scintillans","Noctiluca scintillans","scintillans","Noctiluca_scintillans","Noctiluca_scintillans",15000,1
+"Stellate body (Land plant hair)","Plantae","N/A","N/A","N/A","N/A","N/A",NA,"Stellate body (Land plant hair)","Stellate body","N/A_Stellate body",NA,1e-04,1
+"Scrippsiella spp.","Protista","Dinoflagellata","Dinophyceae","Peridiniales","Calciodinellaceae","Scrippsiella",NA,"Scrippsiella spp.","N/A","N/A",NA,190000,5
+"Actiniscus pentasterias","Protista","Ochrophyta","Dictyochophyceae","Dictyochales","Dictyochaceae","Actiniscus","Actiniscus_pentasterias","Actiniscus pentasterias","pentasterias","Actiniscus_pentasterias","Actiniscus_pentasterias",15000,1
+"Proboscia alata","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Proboscia","Proboscia_alata","Proboscia alata","alata","Proboscia_alata","Proboscia_alata",130000.0002,8
+"Leptocylindrus mediterraneus","Protista","Ochrophyta","Bacillariophyceae","Leptocylindrales","Leptocylindraceae","Leptocylindrus","Leptocylindrus_mediterraneus","Leptocylindrus mediterraneus","mediterraneus","Leptocylindrus_mediterraneus","Leptocylindrus_mediterraneus",210000,6
+"Proboscia inermis","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Proboscia","Proboscia_inermis","Proboscia inermis","inermis","Proboscia_inermis","Proboscia_inermis",15000,1
+"Dinophysis acuminata","Protista","Dinoflagellata","Dinophyceae","Dinophysales","Dinophysiaceae","Dinophysis","Dinophysis_acuminata","Dinophysis acuminata","acuminata","Dinophysis_acuminata","Dinophysis_acuminata",15000,1
+"Dinophysis tripos","Protista","Dinoflagellata","Dinophyceae","Dinophysales","Dinophysiaceae","Dinophysis","Dinophysis_tripos","Dinophysis tripos","tripos","Dinophysis_tripos","Dinophysis_tripos",15000,1
+"Nitzschia bicapitata","Protista","Ochrophyta","Bacillariophyceae","Bacillariales","Bacillariaceae","Nitzschia","Nitzschia_bicapitata","Nitzschia bicapitata","bicapitata","Nitzschia_bicapitata","Nitzschia_bicapitata",15000.0001,2
+"Rhizosolenia spp.","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Rhizosolenia",NA,"Rhizosolenia spp.","N/A","N/A",NA,15000,1
+"Prorocentrum micans","Protista","Dinoflagellata","Dinophyceae","Prorocentrales","Prorocentraceae","Prorocentrum","Prorocentrum_micans","Prorocentrum micans","micans","Prorocentrum_micans","Prorocentrum_micans",65000,3
+"Spiniferites cysts","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Gonyaulacaceae","Spiniferites",NA,"Spiniferites cysts","N/A","N/A",NA,30000.0005,7
+"Scrippsiella cysts","Protista","Dinoflagellata","Dinophyceae","Peridiniales","Calciodinellaceae","Scrippsiella",NA,"Scrippsiella cysts","N/A","N/A",NA,30000,2
+"Acanthoica quattrospina","Protista","Haptophyta","Prymnesiophyceae","Syracosphaerales","Acanthoicaceae","Acanthoica","Acanthoica_quattrospina","Acanthoica quattrospina","quattrospina","Acanthoica_quattrospina","Acanthoica_quattrospina",115000,3
+"Braarudosphaera bigelowii","Protista","Haptophyta","Prymnesiophyceae","Isochrysidales","Braarudosphaeraceae","Braarudosphaera","Braarudosphaera_bigelowii","Braarudosphaera bigelowii","bigelowii","Braarudosphaera_bigelowii","Braarudosphaera_bigelowii",1e+05,4
+"Emiliania huxleyi type","Protista","Haptophyta","Prymnesiophyceae","Isochrysidales","Noelaerhabdaceae","Gephyrocapsa",NA,"Emiliania huxleyi type","huxleyi type","Gephyrocapsa_huxleyi type",NA,750000,19
+"Rhabdosphaera clavigera","Protista","Haptophyta","Prymnesiophyceae","Syracosphaerales","Rhabdosphaeraceae","Rhabdosphaera","Rhabdosphaera_clavigera","Rhabdosphaera clavigera","clavigera","Rhabdosphaera_clavigera","Rhabdosphaera_clavigera",700000.0001,14
+"Syracosphaera pulchra","Protista","Haptophyta","Prymnesiophyceae","Syracosphaerales","Syracosphaeraceae","Syracosphaera","Syracosphaera_pulchra","Syracosphaera pulchra","pulchra","Syracosphaera_pulchra","Syracosphaera_pulchra",30000,2
+"Coccolithus pelagicus","Protista","Haptophyta","Prymnesiophyceae","Isochrysidales","Coccolithaceae","Coccolithus","Coccolithus_pelagicus","Coccolithus pelagicus","pelagicus","Coccolithus_pelagicus","Coccolithus_pelagicus",30000,2
+"Scyphosphaera apsteinii","Protista","Haptophyta","Prymnesiophyceae","Syracosphaerales","Scyphosphaeraceae","Scyphosphaera","Scyphosphaera_apsteinii","Scyphosphaera apsteinii","apsteinii","Scyphosphaera_apsteinii","Scyphosphaera_apsteinii",15000,1
+"Rhizomonas setigera = (Solenicola setigera) (+)","Chromista","Bigyra","Nanomonadea","Uniciliatida","Solenicolidae","Solenicola","Solenicola_setigera","Solenicola setigera","setigera","Solenicola_setigera","Solenicola_setigera",1e-04,1
+"Prorocentrum spp. (Exuviaella type)","Protista","Dinoflagellata","Dinophyceae","Prorocentrales","Prorocentraceae","Prorocentrum",NA,"Prorocentrum spp. ('Exuviaella' type)","N/A","N/A",NA,495000,15
+"Pseudo-nitzschia delicatissima complex","Protista","Ochrophyta","Bacillariophyceae","Bacillariales","Bacillariaceae","Pseudo-nitzschia","Pseudo-nitzschia_delicatissima","Pseudo-nitzschia delicatissima complex","delicatissima","Pseudo-nitzschia_delicatissima","Pseudo-nitzschia_delicatissima",15000,1
+"Pseudo-nitzschia seriata complex","Protista","Ochrophyta","Bacillariophyceae","Bacillariales","Bacillariaceae","Pseudo-nitzschia","Pseudo-nitzschia_seriata","Pseudo-nitzschia seriata complex","seriata","Pseudo-nitzschia_seriata","Pseudo-nitzschia_seriata",30000,2
+"Trichodesmium spp.","Bacteria","Cyanobacteria","Cyanophyceae","Oscillatoriales","Trichodesmiaceae","Trichodesmium",NA,"Trichodesmium spp.","N/A","N/A",NA,2e-04,2
+"Guinardia delicatula","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Guinardia","Guinardia_delicatula","Guinardia delicatula","delicatula","Guinardia_delicatula","Guinardia_delicatula",15000,1
+"Goniodoma polyedricum","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Goniodomataceae","Goniodoma","Goniodoma_polyedricum","Goniodoma polyedricum","polyedricum","Goniodoma_polyedricum","Goniodoma_polyedricum",1e-04,1
+"Dinophyceae unidentified","Protista","Dinoflagellata","Dinophyceae","N/A","N/A","N/A",NA,"Dinophyceae unidentified","N/A","N/A",NA,125000,7
+"Corethron hystrix","Protista","Ochrophyta","Bacillariophyceae","Corethrales","Corethraceae","Corethron","Corethron_hystrix","Corethron hystrix","hystrix","Corethron_hystrix","Corethron_hystrix",15000,1
+"Proboscia indica","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Proboscia","Proboscia_indica","Proboscia indica","indica","Proboscia_indica","Proboscia_indica",45000.0001,4
+"Rhizosolenia imbricata","Protista","Ochrophyta","Bacillariophyceae","Rhizosoleniales","Rhizosoleniaceae","Rhizosolenia","Rhizosolenia_imbricata","Rhizosolenia imbricata","imbricata","Rhizosolenia_imbricata","Rhizosolenia_imbricata",15000,1
+"Ceratium spp. developing (asexual)","Protista","Dinoflagellata","Dinophyceae","Gonyaulacales","Ceratiaceae","Tripos",NA,"Ceratium spp. developing (asexual)","N/A","N/A",NA,15000,1
+"Nitzschia/Pseudo-nitzschia spp. (unidentified)","Protista","Ochrophyta","Bacillariophyceae","Bacillariales","Bacillariaceae","Nitzschia / Pseudo-nitzschia",NA,"Nitzschia/Pseudo-nitzschia spp. (unidentified)","N/A","N/A",NA,15000,1
+"Brown algae sporophyte","Protista","Ochrophyta","Phaeophyceae","N/A","N/A","N/A",NA,"Brown algae sporophyte","N/A","N/A",NA,15000.0001,2
